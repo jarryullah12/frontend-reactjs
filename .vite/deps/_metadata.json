@@ -1,0 +1,43 @@
+{
+  "hash": "84db2b14",
+  "configHash": "f0cf6ee1",
+  "lockfileHash": "aa0ca430",
+  "browserHash": "2e861075",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "ae56b19d",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "cae019dc",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../node_modules/react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "7a2ebdb0",
+      "needsInterop": false
+    },
+    "@supabase/supabase-js": {
+      "src": "../../node_modules/@supabase/supabase-js/dist/index.mjs",
+      "file": "@supabase_supabase-js.js",
+      "fileHash": "22ce4bed",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-GOBB56EI": {
+      "file": "chunk-GOBB56EI.js"
+    },
+    "chunk-ZDXYSYSB": {
+      "file": "chunk-ZDXYSYSB.js"
+    },
+    "chunk-5WRI5ZAA": {
+      "file": "chunk-5WRI5ZAA.js"
+    }
+  }
+}

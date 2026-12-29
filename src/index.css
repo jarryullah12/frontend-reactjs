@@ -1,0 +1,61 @@
+@font-face {
+  font-family: 'Jameel Noori Nastaliq';
+  src: url('/fonts/jameel-noori-nastaleeq.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  direction: rtl;
+  font-size: 17px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Jameel Noori Nastaliq', 'Noto Nastaliq Urdu', serif;
+  line-height: 2;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+input,
+textarea,
+select,
+button {
+  font-family: inherit;
+  line-height: 1.8;
+}
+
+/* Nastaliq font ko thori aur jagah chahiye */
+h1,
+h2,
+h3,
+h4 {
+  line-height: 2.1;
+}
+
+table {
+  line-height: 1.9;
+}
+
+@layer components {
+  .font-urdu {
+    font-family: 'Jameel Noori Nastaliq', 'Noto Nastaliq Urdu', serif;
+  }
+
+  .brand-gradient {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+
+  .card {
+    background: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  }
+}
